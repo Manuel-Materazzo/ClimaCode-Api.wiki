@@ -23,7 +23,7 @@ GET /api/nowcast/raw?latitude=48.8566&longitude=2.3522
 
 ---
 
-### Get Matched Nowcast
+## Get Matched Nowcast
 **Endpoint**: `/nowcast/weatherMatch`  
 **Method**: `GET`  
 **Description**: Fetch nowcasts that match specific weather conditions.  
